@@ -63,9 +63,7 @@ Compounding	Amount after 3 years
 (c) With $i=2%$, the real rate is $(1+r_\text{eff})/1.02-1$:
 (i) $0.980%$, (ii) $1.021%$, (iii) $1.003%$, (iv) $1.025%$.
 (d) With semi-annual compounding, we need $700(1.015)^{k}\ge 1000$, where $k$ is the number of half-years:
-$$
-k \ge \frac{\ln(1000/700)}{\ln 1.015} = 23.96 .
-$$
+$k \ge \frac{\ln(1000/700)}{\ln 1.015} = 23.96 .$
 Interest is only added every six months, so it takes $k=24$ half-years, i.e. 12 years.
 ### Exercise 6 (Sheet 1): which credit card is cheapest?
 We compare effective rates. As borrowers, we want the lowest one.
@@ -74,9 +72,6 @@ B: $\left(1+\frac{0.235}{12}\right)^{12}-1 = 26.20%$
 C: compounded annually, so $r_\text{eff}=24.20%$
 Company C offers the best deal.
 
-### Exercise 1.x (from Exercise Sheet 1)
-
-Question, then your solution.
 
 ## Spreadsheet
 
