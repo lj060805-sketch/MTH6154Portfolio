@@ -6,10 +6,13 @@ Online study portfolio for the module "Financial Mathematics"
 [Back to contents](../README.md)
 
 ## Summary
-#Simple interest. If I deposit $P_0$ for $T$ years at rate $r$, I get back 
+# Simple interest.
+If I deposit $P_0$ for $T$ years at rate $r$, I get back 
 $$P_1= (1+rT)P_0 .$$
 The return is $P_1-P_0$, the percentage return is $R=(P_1-P_0)/P_0$ and the annualised return is $R/T$
-#Deposits for other maturities: compounding SONIA. Banks deposit overnight at SONIA, which follows the Bank of England base rate. What about deposits for other maturities? One idea is compounding:
+
+# Deposits for other maturities:
+compounding SONIA. Banks deposit overnight at SONIA, which follows the Bank of England base rate. What about deposits for other maturities? One idea is compounding:
 
 Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
 as $A = P(1+i)^n$, and a displayed formula uses double dollars:
