@@ -39,23 +39,40 @@ Gives the real rate:
 $1+r_\text{real} = \frac{1+r}{1+i}, \qquad r_\text{real}\approx r-i .$
 
 
-
-
-
-
-Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
-as $A = P(1+i)^n$, and a displayed formula uses double dollars:
-
-$$
-\left(1+\frac{i^{(m)}}{m}\right)^m = 1+i
-$$
-
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+I have £8,000 to put away for 10 years. Bank A pays 4.5% compounded annually, Bank B pays 4.5% compounded monthly, and Bank C pays 4.5% compounded continuously. How much more does B or C pay than A, and how long until my money doubles?
+Bank A (annual): $8000(1.045)^{10}$ = £12,423.76.
+Bank B (monthly): $8000\left(1+\frac{0.045}{12}\right)^{120}$ = £12,535.94.
+Bank C (continuous): $8000,e^{0.045\times 10} = 8000,e^{0.45}$ = £12,546.50.
+So monthly compounding earns £112.18 more than annual compounding, and continuous compounding adds only another £10.56. The effective rates are 4.5000%, 4.5940% and 4.6028%. As $n$ grows, the extra gain gets smaller and smaller.
+Doubling time with Bank C: $T=\ln 2/0.045 = 15.40$ years. The rule of 72 gives $72/4.5 = 16$ years, which is a decent mental estimate.
+With inflation of 2%: the real rate for Bank A is $1.045/1.02-1 = 2.45%$, close to the approximation $4.5%-2% = 2.5%$.
+
 
 ## Solved exercises
+### Exercise 1 (Sheet 1): £700 at a nominal 3% for three years
+(a) After three years:
+Compounding	Amount after 3 years
+(i) annually	$700(1.03)^3$ = £764.91 ≈ £765
+(ii) monthly	$700(1+0.03/12)^{36}$ = £765.84 ≈ £766
+(iii) semi-annually	$700(1.015)^{6}$ = £765.41 ≈ £765
+(iv) continuously	$700e^{0.09}$ = £765.92 ≈ £766
+(b) The effective rates are $r_\text{eff}=(1+r/n)^n-1$:
+(i) $3.000%$, (ii) $3.042%$, (iii) $3.023%$, (iv) $e^{0.03}-1=3.046%$.
+(c) With $i=2%$, the real rate is $(1+r_\text{eff})/1.02-1$:
+(i) $0.980%$, (ii) $1.021%$, (iii) $1.003%$, (iv) $1.025%$.
+(d) With semi-annual compounding, we need $700(1.015)^{k}\ge 1000$, where $k$ is the number of half-years:
+$$
+k \ge \frac{\ln(1000/700)}{\ln 1.015} = 23.96 .
+$$
+Interest is only added every six months, so it takes $k=24$ half-years, i.e. 12 years.
+### Exercise 6 (Sheet 1): which credit card is cheapest?
+We compare effective rates. As borrowers, we want the lowest one.
+A: $\left(1+\frac{0.234}{365}\right)^{365}-1 = 26.35%$
+B: $\left(1+\frac{0.235}{12}\right)^{12}-1 = 26.20%$
+C: compounded annually, so $r_\text{eff}=24.20%$
+Company C offers the best deal.
 
 ### Exercise 1.x (from Exercise Sheet 1)
 
