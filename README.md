@@ -14,7 +14,7 @@ The return is $P_1-P_0$, the percentage return is $R=(P_1-P_0)/P_0$ and the annu
 ### Deposits for other maturities: compounding SONIA.
 Banks deposit overnight at SONIA, which follows the Bank of England base rate. What about deposits for other maturities? 1 idea is compounding:
 $$P \to P\left(1+\tfrac{\text{SONIA}}{365}\right) \text{ (day 1)} \to P\left(1+\tfrac{\text{SONIA}}{365}\right)^2 \text{ (day 2)} \to \cdots \to P\left(1+\tfrac{\text{SONIA}}{365}\right)^{10}.$$
-For a 10-day deposit, if SONIA = 3.73%, then we get £$P\times 1.001022$, so return is £$P\times 0.001022$ and the % return is $R=0.1022%$. Annualised return is $r=R/T=R/(10/365)=3.7317%$. This is the 10-day deposit rate.
+For a 10-day deposit, if SONIA = 3.73%, then we get $£P\times 1.001022$, so return is $£P\times 0.001022$ and the % return is $R=0.1022%$. Annualised return is $r=R/T=R/(10/365)=3.7317%$. This is the 10-day deposit rate.
 BUT this is not what actually happens; if base rate changes, SONIA changes and also deposits for different dates have different supply and demand.
 In a healthy economy: there are plenty of 1W and 1M deposits from salaries and economic activity- so short-end interest rates go down. Companies invest in capital and individuals invest in mortgages, so long-end rates go up. In an unhealthy economy its the other way around. Plotting rate against maturity (1W, 1M, 1Y, 5Y, 10Y, 20Y) gives the yield curve. We only know a few values of the curve, and the rest are interpolated.
 ### How is the 1M rate found?
