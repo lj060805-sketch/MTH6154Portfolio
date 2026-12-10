@@ -75,3 +75,5 @@ Company C offers the best deal.
 ## Spreadsheet
 
 (https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%201.xlsx)
+![Growth of £1,000 under four compounding conventions]
+Growth sheet: change the principal, the nominal rate and the number of compounding periods (the cells `P`, `Rate`, `CompPyear`). The table and chart show the value over 30 years under simple, annual, $n$-times and continuous compounding. On the right are the effective rates and three doubling times (exact continuous, exact annual, rule of 72).
