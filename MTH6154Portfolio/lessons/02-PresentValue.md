@@ -62,5 +62,6 @@ The two offers are so close that the compounding convention changes the answer. 
 
 
 ## Spreadsheet
+### Loan Repayment Schedule
 
 https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/WEEK%202%20.xlsx:change the amount, APR, term and payments per year. Shows the periodic rate, the payment (checked against `PMT()`), the total interest, and a full repayment schedule that splits each payment into interest and capital. The final balance is 0, which checks the formula. Terms of up to 30 years (360 payments) work, so it can also be used as a mortgage calculator.
