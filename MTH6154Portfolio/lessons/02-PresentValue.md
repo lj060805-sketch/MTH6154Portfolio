@@ -63,5 +63,4 @@ The two offers are so close that the compounding convention changes the answer. 
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+:change the amount, APR, term and payments per year. Shows the periodic rate, the payment (checked against `PMT()`), the total interest, and a full repayment schedule that splits each payment into interest and capital. The final balance is 0, which checks the formula. Terms of up to 30 years (360 payments) work, so it can also be used as a mortgage calculator.
