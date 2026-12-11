@@ -64,5 +64,5 @@ Matching durations gives $25,Pe^{-1.75} = \tau_L V_L = 309.28$, so $Pe^{-1.75}=1
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+(https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/Week%203.xlsx): enter up to ten cash flows and a rate. Sheet gives $V$, $\tau$ and $c$, then shows how well the approximations work. Take default 5-year, 6% coupon bond at $r=5%$ and a 1% rate rise: the exact new value is 99.23, the duration-only estimate is 99.12, and duration plus convexity gives 99.23. Convexity fixes almost all of the error.
+
