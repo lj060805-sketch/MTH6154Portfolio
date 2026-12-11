@@ -51,4 +51,4 @@ The price is £35,700.
 
 ## Spreadsheet
 
-type in a spot curve. This produces the discount factors, the one-year forward rate, the price of the coupon bond based on the curve, and the yield to maturity of the coupon bond (`RATE()’). Graph is comparing the two curves. The forward curve is above the spot curve when the spot curve rises.
+https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%204.xlsx type in a spot curve. This produces the discount factors, the one-year forward rate, the price of the coupon bond based on the curve, and the yield to maturity of the coupon bond (`RATE()’). Graph is comparing the two curves. The forward curve is above the spot curve when the spot curve rises.
