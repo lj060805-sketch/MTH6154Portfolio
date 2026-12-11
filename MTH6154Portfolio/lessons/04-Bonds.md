@@ -1,17 +1,16 @@
-# 1. Interest rates
+# 4. Bonds
 
 [Back to contents](../README.md)
 
 ## Summary
+A **bond** is a loan that is traded. The issuer (a government or a company) makes 2 types of payment:
+- small, regular, fixed amounts = **coupons**
+- a large sum at the end = the **face value**
+- there is a coupon also on the last date.
+Interest rates go up, the value of the bond goes down. Interest rates go down, the value of the bond goes up.
+### Value of a bond.
+There are zero-coupon bonds (US/UK Treasury bills) and bonds with coupons.
 
-In your own words, the main ideas of the lesson. Short sentences are fine.
-
-Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
-as $A = P(1+i)^n$, and a displayed formula uses double dollars:
-
-$$
-\left(1+\frac{i^{(m)}}{m}\right)^m = 1+i
-$$
 
 ## My example
 
