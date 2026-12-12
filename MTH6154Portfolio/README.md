@@ -19,5 +19,4 @@ module MTH6154 Financial Mathematics I.
 
 ## AI use
 
-Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
-my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
+I checked the math of my OWN example ONCE COMPLETED MYSELF to double check the answer I gave was correct, used to find out why my simulator function wasn't working when make excel spreadsheet.
