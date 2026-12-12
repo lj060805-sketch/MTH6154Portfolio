@@ -32,11 +32,18 @@ A share trades at £100, $r=5%$ (continuous) and $T=1$ year. A call with $K=100$
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 2 (Sheet 6): payoff functions
+(a) Call on 3 shares, strike £40: payoff $3,(S(T)-40)^+$. It is 0 below 40, then rises with slope 3.
+(b) Put to sell 2 shares, strike £100: payoff $2,(100-S(T))^+$. It falls from 200 at $S(T)=0$ to 0 at $S(T)=100$, then stays at 0.
+(c) Forward to sell 2 shares at $F=80$: payoff $2,(80-S(T))$. It is a straight line with slope −2, crossing zero at 80, and unlike the option it can be negative.
+### Exercise 4 (Sheet 6): interest rate from put–call parity
+We have $S(0)=12$, $C=12.5$, $P=14.5$, $K=30$, $T=10$. Put–call parity gives $14.5+12 = 12.5+30e^{-10r}$, so
+$e^{-10r}=\frac{14}{30}\ \Rightarrow\ r=\frac{\ln(30/14)}{10} = 7.62% .$
 
-Question, then your solution.
 
 ## Spreadsheet
 
-[06-Payoffs](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%206%20payoffs.xlsx): what it
-does, which cells to change and what to look at.
+[06-Payoffs](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%206%20payoffs.xlsx): 
+- Inputs: share price, rate, expiry, strike, call and put premiums, and a second strike and premium for the spread.
+- Outputs: discount factor, fair forward price, both sides of put–call parity and the put price that parity implies, break-even prices for the call, put and straddle, maximum profit of the bull spread.
+The table runs $S(T)$ from 0 to 200 and gives the payoffs of a call, a put and a forward, and the profits of a call, a put, a straddle and a bull call spread. Try raising put premium above the parity value to see the parity check fail.
