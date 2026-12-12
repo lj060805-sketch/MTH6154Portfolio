@@ -55,6 +55,6 @@ $\mathbb E(e^R)$ vs $e^{\mathbb E(R)}$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx):
+(https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%205%20stochastic%20rates.xlsx):
 - Theory sheet: input the deposit, the number of years (1 to 10) and either the mean and standard deviation of the annual rate (with any distribution) or $\mu$, $\sigma$ and the target for the log-normal distribution. This will give the exact mean, standard deviation, median, $\mathbb P(A_n > \text{target})$ and quartiles using the formulas `NORM.S.DIST` and `NORM.S.INV`.
 -Simulation sheet: 2,000 paths. Each yearly growth rate is calculated by `EXP(NORM.INV(RAND(), Mu, Sigma))`, and its value is the product of all the values. F9 to refresh. The table shows comparison between the simulation results and the exact mean, median, probability, quartiles and standard deviation, with a 20-bin histogram (made using `COUNTIFS`).
