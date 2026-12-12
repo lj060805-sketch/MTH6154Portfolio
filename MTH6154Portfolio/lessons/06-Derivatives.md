@@ -38,5 +38,5 @@ Question, then your solution.
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
+[06-Payoffs](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%206%20payoffs.xlsx): what it
 does, which cells to change and what to look at.
