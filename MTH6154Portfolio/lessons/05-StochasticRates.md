@@ -36,15 +36,27 @@ Median: $1000e^{0.30}$ = £1,349.86. Mean: $1000e^{0.30+0.00225}$ = £1,352.90, 
 $\mathbb P(A_5>1400) = 1-\Phi\left(\frac{\ln 1.4-0.30}{0.0671}\right)=1-\Phi(0.544)$ = 29.3%.
 Quartiles: $1000,e^{0.30\pm 0.6745\times 0.0671}$, so £1,290.14 and £1,412.34. Half the time I end up between these two values.
 My spreadsheet simulates this 2,000 times with `RAND()`. The simulated values match the formulas to within about 1%:
-
+https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/images/week%205%20histogram.png
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 1 (Sheet 5): two conventions
+The rate is $R=3%$ with probability 0.3 and $R=3.5%$ with probability 0.7.
+(a) Continuous: End with $Pe^{0.03}=1.030455P$ or $Pe^{0.035}=1.035620P$, so
+$$
+\mathbb E = P,(0.3e^{0.03}+0.7e^{0.035}) = 1.034070,P .
+$$
+(b) Effective: I end with $1.03P$ or $1.035P$, so $\mathbb E = P(1+\mathbb E R) = 1.0335,P$.
+### Exercise 2 (Sheet 5): 
+$\mathbb E(e^R)$ vs $e^{\mathbb E(R)}$
+(a) $\mathbb E(R)=0.3(0.03)+0.7(0.035)=3.35%$.
+(b) $e^{\mathbb E(R)}=e^{0.0335}=1.034067$.
+(c) $\mathbb E(e^R)=1.034070$.
+(d) They are not equal: $\mathbb E(e^R)$ is slightly larger. This is Jensen's inequality ($e^x$ is convex), so the expected growth factor is not the growth factor at the expected rate.
 
-Question, then your solution.
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx):
+- Theory sheet: input the deposit, the number of years (1 to 10) and either the mean and standard deviation of the annual rate (with any distribution) or $\mu$, $\sigma$ and the target for the log-normal distribution. This will give the exact mean, standard deviation, median, $\mathbb P(A_n > \text{target})$ and quartiles using the formulas `NORM.S.DIST` and `NORM.S.INV`.
+-Simulation sheet: 2,000 paths. Each yearly growth rate is calculated by `EXP(NORM.INV(RAND(), Mu, Sigma))`, and its value is the product of all the values. F9 to refresh. The table shows comparison between the simulation results and the exact mean, median, probability, quartiles and standard deviation, with a 20-bin histogram (made using `COUNTIFS`).
