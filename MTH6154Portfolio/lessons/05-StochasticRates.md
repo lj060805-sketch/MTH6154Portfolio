@@ -43,9 +43,7 @@ https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/i
 ### Exercise 1 (Sheet 5): two conventions
 The rate is $R=3%$ with probability 0.3 and $R=3.5%$ with probability 0.7.
 (a) Continuous: End with $Pe^{0.03}=1.030455P$ or $Pe^{0.035}=1.035620P$, so
-$$
-\mathbb E = P,(0.3e^{0.03}+0.7e^{0.035}) = 1.034070,P .
-$$
+$\mathbb E = P,(0.3e^{0.03}+0.7e^{0.035}) = 1.034070,P .$
 (b) Effective: I end with $1.03P$ or $1.035P$, so $\mathbb E = P(1+\mathbb E R) = 1.0335,P$.
 ### Exercise 2 (Sheet 5): 
 $\mathbb E(e^R)$ vs $e^{\mathbb E(R)}$
