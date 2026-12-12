@@ -12,7 +12,7 @@ module MTH6154 Financial Mathematics I.
 | 3 | Immunisation | [notes](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/lessons/03-Immunisation.md#3-immunisation) | [xlsx](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/Week%203.xlsx) |
 | 4 | Bonds |[notes](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/lessons/04-Bonds.md) |  [xlsx](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%204.xlsx) ||
 | 5 | Stochastic interest rates |[notes](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/lessons/05-StochasticRates.md) |[xlsx](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%205%20stochastic%20rates.xlsx) |
-| 6 | Equities and derivatives |[notes](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/lessons/06-Derivatives.md)| [xlsx]|
+| 6 | Equities and derivatives |[notes](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/lessons/06-Derivatives.md)| [xlsx](https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/week%206%20payoffs.xlsx)|
  
 
 
