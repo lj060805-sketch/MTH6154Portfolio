@@ -4,26 +4,29 @@
 
 ## Summary
 ### Present value and discount factors. 
-The present value of $£P$ at time $t$ is the amount you must deposit now, so that at time $t$ you have $£P$. Def: the discount factor to time $t$ is the PV of £1, $D(t)$. The present value of £$P$ at time $t$ is $£P\cdot D(t)$. We have many ways of quoting rates, and these are just conventions. $D(t)$ is the real thing:
+The present value of $£P$ at time $t$ is the amount you must deposit now, so that at time $t$ you have $£P$. 
+#### Def: 
+the discount factor to time $t$ is the PV of £1, $D(t)$.
+- The present value of £$P$ at time $t$ is $£P\cdot D(t)$. Rates can be quoted in various ways, and these are conventions. $D(t)$ is the real thing:
 $D(t) = (1+r)^{-t}\ \text{(annual compounding)}, \qquad D(t)=e^{-rt}\ \text{(continuous compounding)}.$
 $\left(1+\frac{i^{(m)}}{m}\right)^m = 1+i$
 ### Net Present Value (NPV)
 For a stream of cash flows $C_0, C_1,\dots,C_n$ at times $t_0,\dots,t_n$ (negative for money paid out, positive for money received):
 $\text{NPV}(r) = \sum_{i=0}^{n} C_i,D(t_i) = \sum_{i=0}^{n}\frac{C_i}{(1+r)^{t_i}} .$
-We assume the rate is always the same. What is $C_1+C_2+C_3$? Nonsense: cash paid at different times can't be added. We have to discount it first.
+We assume the rate is always the same. What is $C_1+C_2+C_3$? It has no meaning- cash paid at different times can't be added. We have to discount it first.
 If NPV > 0, the present value of future cash flows is more than $-C_0$, so it is a good trade. If NPV < 0, it is a bad trade.
 ### Useful closed forms. 
 These come from the geometric series $\sum_{i=1}^n x^i = x\frac{1-x^n}{1-x}$:
 #### Annuity 
 (payment $C$ at the end of each period for $n$ periods): $\displaystyle PV = C,\frac{1-(1+r)^{-n}}{r}$.
 #### Perpetuity
-(payment $C$ every year forever, starting in one year): $\displaystyle PV = \frac{C}{r}$. With $\beta=\frac{1}{1+r}$, $\sum_{i\ge1}\beta^i=\frac{\beta}{1-\beta}$ is true only if $|\beta|<1 \iff |1+r|>1$, which is true if the interest rate is positive.
+(payment $C$ every year forever, starting in one year): $\displaystyle PV = \frac{C}{r}$. With $\beta=\frac{1}{1+r}$, $\sum_{i\ge1}\beta^i=\frac{\beta}{1-\beta}$ is true only if $|\beta|<1 \iff |1+r|>1$, which is true if the interest rate> 0.
 #### Loan:
 $n$ equal instalments $X$ have PV equal to the loan $L$, so $X = \frac{L,r}{1-(1+r)^{-n}}$.
 ### Internal rate of return (IRR). 
-If we invest $£P_0$ now and get $£P_1$ in 1 year, then to see how well we did we use the annualised rate of return $r=\frac{P_1-P_0}{P_0}\cdot\frac1t$. If $r\le$ the bank depo rate, it is a poor investment. If $r>$ the bank depo rate, it is a good investment if there is no risk. NPV is an amount in £, but people prefer a return on investment (ROI). An interesting number is the "fake interest rate" that makes NPV = 0.
+If we invest $£P_0$ now and get $£P_1$ in 1 year, to see what was made we use the annualised rate of return $r=\frac{P_1-P_0}{P_0}\cdot\frac1t$. If $r\le$ the bank depo rate, it is a poor investment. If $r>$ the bank depo rate, it is a good investment if there is no risk. NPV is an amount in £, but people prefer a return on investment (ROI). An interesting number is the "fake interest rate" that makes NPV = 0.
 #### Def: 
-If you have cash flows $C_0, C_1,\dots,C_n$ at times $t_0=0, t_1,\dots,t_n$, then the IRR is the number $r$ such that $C_0+\frac{C_1}{(1+r)^{t_1}}+\cdots+\frac{C_n}{(1+r)^{t_n}}=0$, i.e. the rate such that NPV = 0. The IRR is an ROI measure: a replacement for the annualised % return when there is more than one cash flow. If the IRR is higher than the prevailing rate, the investment is a good one. If the signs of the cash flows change more than once, there can be several IRRs 
+For cash flows $C_0, C_1,\dots,C_n$ at times $t_0=0, t_1,\dots,t_n$, then the IRR is the number $r$ such that $C_0+\frac{C_1}{(1+r)^{t_1}}+\cdots+\frac{C_n}{(1+r)^{t_n}}=0$, i.e. the rate such that NPV = 0. The IRR is an ROI measure: a replacement for the annualised % return when there is more than one cash flow. If the IRR is higher than the prevailing rate, the investment is a good one. If the signs of the cash flows change more than once, there can be several IRRs 
 ### Theorem (proof will be on the exam). 
 Let $C_0<0$ and $C_1,\dots,C_n>0$ at times $0<t_1<\dots<t_n$, and
 $f(r) = C_0 + \sum_{i=1}^n C_i(1+r)^{-t_i}, \qquad r\in(-1,\infty).$
@@ -64,4 +67,4 @@ The two offers are so close that the compounding convention changes the answer. 
 ## Spreadsheet
 ### Loan Repayment Schedule
 
-https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/WEEK%202%20.xlsx:change the amount, APR, term and payments per year. Shows the periodic rate, the payment (checked against `PMT()`), the total interest, and a full repayment schedule that splits each payment into interest and capital. The final balance is 0, which checks the formula. Terms of up to 30 years (360 payments) work, so it can also be used as a mortgage calculator.
+https://github.com/lj060805-sketch/MTH6154Portfolio/blob/main/MTH6154Portfolio/spreadsheets/WEEK%202%20.xlsx:change the amount, APR, term and payments per year. Shows the periodic rate, the payment (checked against `PMT()`), the total interest, and a full repayment schedule that splits each payment into interest and capital. The final balance is 0, which checks the formula. Terms of up to 30 years (360 payments) work, so can also be used as a mortgage calculator.
