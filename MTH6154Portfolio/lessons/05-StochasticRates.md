@@ -4,7 +4,8 @@
 
 ## Summary
 
-Forward Rate Agreements (FRAs). Example: you are a company receiving £1m from a customer in 1M. In 2M you need to pay the builders of a new factory, so you need to plan today what you can pay them. A FRA is a contract in which counterparty 1 pays $P$ at $t_1$ and counterparty 2 pays back $P(1+f_{t_1,t_2})^{t_2-t_1}$ at $t_2$. All cash flows are known now, so the FRA locks in a future rate and removes the company's interest rate risk (the bank now carries it). 
+### Forward Rate Agreements (FRAs). 
+**Example:** you are a company receiving £1m from a customer in 1M. In 2M you need to pay the builders of a new factory, so you need to plan today what you can pay them. A FRA is a contract in which counterparty 1 pays $P$ at $t_1$ and counterparty 2 pays back $P(1+f_{t_1,t_2})^{t_2-t_1}$ at $t_2$. All cash flows are known now, so the FRA locks in a future rate and removes the company's interest rate risk (the bank now carries it). 
 #### Definition: 
 the forward rate for $t_1,t_2$ is the fair rate for a FRA, denoted $f_{t_1,t_2}$:
 $(1+f_{t_1,t_2})^{t_2-t_1}=\frac{(1+s_{t_2})^{t_2}}{(1+s_{t_1})^{t_1}}=\frac{D(t_1)}{D(t_2)} .$
