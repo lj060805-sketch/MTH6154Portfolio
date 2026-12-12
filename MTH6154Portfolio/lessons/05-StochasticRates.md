@@ -30,8 +30,13 @@ Because $e^x$ is convex, $\mathbb E(e^R)\ge e^{\mathbb E(R)}$. Randomness in rat
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+I save £1,000 for 5 years. Each year's continuously compounded rate is independent and $\mathcal N(6%, 3%^2)$. On average what will I have, what is the chance of beating £1,400, and what is the likely range?
+$\ln(A_5/1000)\sim\mathcal N(0.30,\ 5\times 0.0009 = 0.0045)$, so the standard deviation is $\sqrt{0.0045}=0.0671$.
+Median: $1000e^{0.30}$ = £1,349.86. Mean: $1000e^{0.30+0.00225}$ = £1,352.90, slightly higher (Jensen).
+$\mathbb P(A_5>1400) = 1-\Phi\left(\frac{\ln 1.4-0.30}{0.0671}\right)=1-\Phi(0.544)$ = 29.3%.
+Quartiles: $1000,e^{0.30\pm 0.6745\times 0.0671}$, so £1,290.14 and £1,412.34. Half the time I end up between these two values.
+My spreadsheet simulates this 2,000 times with `RAND()`. The simulated values match the formulas to within about 1%:
+
 
 ## Solved exercises
 
